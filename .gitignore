@@ -1,0 +1,27 @@
+# .NET Core
+bin/
+obj/
+
+# Node
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Uploads
+uploads/

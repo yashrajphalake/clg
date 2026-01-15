@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - YCIS College Alumni</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="main-banner-container">
+        <img src="ycis.png" alt="YCIS Logo" class="banner-logo">
+    </div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="admin-profile">
+                <div class="profile-img"><i class="fas fa-user"></i></div>
+                <h3>Admin</h3>
+                <p>admin@gmail.com</p>
+            </div>
+            <nav class="menu">
+                <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="courses.html" class="active"><i class="fas fa-book"></i> Course</a>
+                <a href="#"><i class="fas fa-calendar-alt"></i> Events</a>
+                <a href="#"><i class="fas fa-clock"></i> Mock Test</a>
+                <a href="#"><i class="fas fa-users"></i> Alumni List</a>
+                <a href="#"><i class="fas fa-chart-line"></i> Report</a>
+            </nav>
+        </aside>
+
+        <main class="main-area">
+            <header class="top-header">
+                <div class="header-left">
+                    <i class="fas fa-bars toggle-btn" id="menuBtn"></i>
+                </div>
+                <div class="header-center">
+                    <h2>DEPARTMENT OF COMPUTER SCIENCE (ENTIRE)</h2>
+                </div>
+                <div class="header-right">
+                    <div class="user-profile-container" onclick="toggleDropdown()">
+                        <div class="user-info">
+                            <img src="assets/user-icon.png" alt="Profile" class="profile-pic"
+                                style="width: 30px; height: 30px; border-radius: 50%; margin-right: 5px;">
+                            <span id="display-name">Loading...</span>
+                            <i class="fas fa-caret-down"></i>
+                        </div>
+
+                        <div id="profile-dropdown" class="dropdown-content">
+                            <p id="user-role-label"
+                                style="font-size: 12px; color: #888; padding: 12px 16px; margin: 0;"></p>
+                            <hr style="margin: 0;">
+                            <a href="profile-details.html"><i class="fas fa-user"></i> My Profile</a>
+                            <a href="#" onclick="logoutUser()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="courses-content">
+                <h2>Our Courses</h2>
+                <div class="course-grid">
+                    <div class="course-card">
+                        <img src="department-web-main\clg\ycis.png" alt="Course Image">
+                        <h3>Web Development</h3>
+                        <p>Master the art of web development with our comprehensive course.</p>
+                        <button class="view-btn">Enroll Now</button>
+                    </div>
+                    <div class="course-card">
+                        <img src="https://via.placeholder.com/300x200" alt="Course Image">
+                        <h3>Data Science</h3>
+                        <p>Unlock the power of data with our in-depth data science program.</p>
+                        <button class="view-btn">Enroll Now</button>
+                    </div>
+                    <div class="course-card">
+                        <img src="https://via.placeholder.com/300x200" alt="Course Image">
+                        <h3>Machine Learning</h3>
+                        <p>Explore the exciting world of machine learning and artificial intelligence.</p>
+                        <button class="view-btn">Enroll Now</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
